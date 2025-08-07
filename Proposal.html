@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Apply for Opportunity</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef2f3;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      width: 80%;
+      margin: 40px auto;
+      background-color: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+
+    .details {
+      background-color: #f9f9f9;
+      border: 1px solid #ccc;
+      padding: 15px;
+      margin-top: 20px;
+      border-radius: 8px;
+    }
+
+    label {
+      display: block;
+      margin-top: 20px;
+      font-weight: bold;
+    }
+
+    textarea {
+      width: 100%;
+      height: 120px;
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      background-color: #4CAF50;
+      color: white;
+      padding: 12px 24px;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    button:hover {
+      background-color: #45a049;
+    }
+  </style>
+  <script>
+    function getOpportunityDetails(job) {
+      const details = {
+        "Graphic Design Internship": "Location: Gilgit\nDuration: 3 months\nTools: Adobe Photoshop, Illustrator\nLooking for students with creativity and passion for design.",
+        "Software Development Project": "Location: Hunza\nTeam-based project\nLanguages: Java, Python, or C++\nLooking for coders with teamwork skills.",
+        "Photography Workshop": "Location: Skardu\nDuration: 2 days\nNo experience needed\nIdeal for beginners who love photography.",
+        "Content Writing for Blog": "Location: Karimabad\nWork from home option\nWrite about tourism, culture and events in Gilgit Baltistan.\nMust have good grammar and SEO understanding."
+      };
+      return details[job] || "Opportunity details not available.";
+    }
+
+    function getRelevantSkills(job) {
+      const skills = {
+        "Graphic Design Internship": [
+          "Ali - Photoshop, Illustrator",
+          "Zara - Logo Design, Branding",
+          "Hasan - UI Design"
+        ],
+        "Software Development Project": [
+          "Ahmed - Java, Python",
+          "Noor - C++, Algorithms",
+          "Sana - Web Development"
+        ],
+        "Photography Workshop": [
+          "Bilal - DSLR, Editing",
+          "Hina - Photo Composition",
+          "Raza - Adobe Lightroom"
+        ],
+        "Content Writing for Blog": [
+          "Maryam - SEO, Grammar",
+          "Imran - Travel Writing",
+          "Iqra - Blog Management"
+        ]
+      };
+      return skills[job] || ["No matching skills found."];
+    }
+
+    function showJobDetails() {
+      const params = new URLSearchParams(window.location.search);
+      const job = params.get("job");
+      document.getElementById("jobTitle").innerText = job;
+      document.getElementById("jobDetails").innerText = getOpportunityDetails(job);
+
+      const skillsList = getRelevantSkills(job);
+      const ul = document.getElementById("relatedSkills");
+      skillsList.forEach(skill => {
+        const li = document.createElement("li");
+        li.innerText = skill;
+        ul.appendChild(li);
+      });
+    }
+
+    function submitProposal() {
+      const proposal = document.getElementById("proposal").value.trim();
+      if (proposal === "") {
+        alert("Please write a proposal before submitting.");
+        return;
+      }
+      alert("You have registered successfully!");
+      window.location.href = "Oppourtinity.html";
+    }
+
+    window.onload = showJobDetails;
+    
+  </script>
+</head>
+<body>
+  <div class="container">
+    <h2>Apply for: <span id="jobTitle"></span></h2>
+
+    <div class="details">
+      <h3>Opportunity Details:</h3>
+      <pre id="jobDetails" style="white-space: pre-wrap; color: #555;"></pre>
+    </div>
+
+    <div class="details">
+      <h3>Students with Related Skills:</h3>
+      <ul id="relatedSkills" style="color: #555;"></ul>
+    </div>
+
+    <label for="proposal">Write a Short Proposal:</label>
+    <textarea id="proposal" placeholder="Why are you a good fit for this opportunity?"></textarea>
+
+    <button onclick="submitProposal()">Submit</button>
+  </div>
+</body>
+</html>

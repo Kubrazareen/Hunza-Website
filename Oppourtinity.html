@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Opportunities</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      width: 80%;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+
+    .opportunity-card {
+      border: 1px solid #1b5e20;
+      padding: 16px;
+      margin: 20px 0;
+      border-radius: 10px;
+      background-color: #fff;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .opportunity-card h3 {
+      margin-top: 0;
+      color: #444;
+    }
+
+    .opportunity-card p {
+      color: #666;
+      font-size: 16px;
+    }
+
+    .Apply-Now-btn, .View-Skills-btn {
+      background-color: #2e7d32;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+
+    .Apply-Now-btn:hover, .View-Skills-btn:hover {
+      background-color: #1b5e20;
+    }
+
+    .nav-buttons {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .nav-buttons button {
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .nav-buttons button:hover {
+      background-color: #45a049;
+    }
+
+    footer {
+      background-color: #2e7d32;
+      color: white;
+      padding: 40px 0;
+      font-size: 14px;
+      margin-top: 50px;
+    }
+
+    footer .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    footer .footer-column {
+      flex: 1;
+      min-width: 250px;
+      margin-bottom: 20px;
+    }
+
+    footer h3 {
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    footer ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    footer ul li a {
+      color: white;
+      text-decoration: none;
+    }
+
+    footer .social-links a {
+      color: white;
+      margin-right: 15px;
+      text-decoration: none;
+    }
+
+    footer .bottom-bar {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Opportunities</h1>
+
+    <div class="opportunity-card">
+      <h3>Graphic Design Internship</h3>
+      <p><strong>Location:</strong> Gilgit</p>
+      <p><strong>Description:</strong> A leading design company is looking for a talented graphic designer for a 3-month internship. Candidates should have proficiency in Adobe Illustrator and Photoshop.</p>
+      <p><strong>Skills Required:</strong> Graphic Design, Adobe Suite</p>
+      <button class="Apply-Now-btn" onclick="location.href='proposal.html?job=Graphic Design Internship'">Apply Now</button>
+      <button class="View-Skills-btn" onclick="location.href='skills.html'">View Skills of Other Students</button>
+    </div>
+
+    <div class="opportunity-card">
+      <h3>Software Development Project</h3>
+      <p><strong>Location:</strong> Hunza</p>
+      <p><strong>Description:</strong> An upcoming software development project needs a team of developers. Proficiency in Java, Python, or C++ is a must.</p>
+      <p><strong>Skills Required:</strong> Software Development, Java, Python, C++</p>
+      <button class="Apply-Now-btn" onclick="location.href='proposal.html?job=Software Development Project'">Apply Now</button>
+      <button class="View-Skills-btn" onclick="location.href='skills.html'">View Skills of Other Students</button>
+    </div>
+
+    <div class="opportunity-card">
+      <h3>Photography Workshop</h3>
+      <p><strong>Location:</strong> Skardu</p>
+      <p><strong>Description:</strong> A renowned photographer is organizing a 2-day photography workshop. Ideal for beginners or anyone interested in improving their photography skills.</p>
+      <p><strong>Skills Required:</strong> Photography, Editing</p>
+      <button class="Apply-Now-btn" onclick="location.href='proposal.html?job=Photography Workshop'">Apply Now</button>
+      <button class="View-Skills-btn" onclick="location.href='skills.html'">View Skills of Other Students</button>
+    </div>
+
+    <div class="opportunity-card">
+      <h3>Content Writing for Blog</h3>
+      <p><strong>Location:</strong> Karimabad</p>
+      <p><strong>Description:</strong> A local tourism website is looking for content writers who can create engaging articles related to travel, tourism, and the culture of Hunza and Gilgit Baltistan.</p>
+      <p><strong>Skills Required:</strong> Content Writing, SEO</p>
+      <button class="Apply-Now-btn" onclick="location.href='proposal.html?job=Content Writing for Blog'">Apply Now</button>
+      <button class="View-Skills-btn" onclick="location.href='skills.html'">View Skills of Other Students</button>
+    </div>
+
+    <div class="nav-buttons">
+      <button onclick="location.href='index.html'">Home</button>
+      <button onclick="location.href='Registration.html'">Register</button>
+      <button onclick="location.href='skills.html'">Skills</button>
+    </div>
+  </div>
+
+   <!-- Footer -->
+   <footer>
+    <div class="container">
+      <div class="footer-column">
+        <h3>About GB Student Talent Hub</h3>
+        <p>Empowering students from Gilgit-Baltistan by connecting them with opportunities to showcase their talents and skills.</p>
+      </div>
+
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="HomePage.html#top">Home</a></li>
+          <li><a href="HomePage.html#about">About</a></li>
+          <li><a href="Oppourtinity.html">Opportunities</a></li>
+          <li><a href="RegistrationPage.html">Register</a></li>
+          <li><a href="HomePage.html#contact-section">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column" id="contact-section">
+        <h3>Contact Information</h3>
+        <p>Email: <a href="mailto:info@gbtalenthub.com">info@gbtalenthub.com</a></p>
+        <p>Phone: +92 3444008381</p>
+        <p>Address: Aliabad, Hunza, Gilgit-Baltistan</p>
+      </div>
+
+      <div class="footer-column">
+        <h3>Follow Us</h3>
+        <div class="social-links">
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-bar">
+      <p>&copy; 2025 GB Student Talent Hub. All rights reserved.</p>
+      <p><a href="terms.html" style="color: white;">Terms of Service</a> | <a href="privacy.html" style="color: white;">Privacy Policy</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

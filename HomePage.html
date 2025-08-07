@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GB Student Talent Hub</title>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f0fdf4;
+    }
+
+    header {
+      background-color: #2e7d32;
+      color: white;
+      padding: 10px 0;
+    }
+
+    .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 90%;
+      margin: auto;
+      max-width: 1100px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo img {
+      height: 60px;
+      margin-right: 10px;
+    }
+
+    .logo h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+    }
+
+    nav ul li a {
+      color: #e8f5e9;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+
+    .welcome-banner {
+      background-color: #c8e6c9;
+      color: #1b5e20;
+      text-align: center;
+      padding: 10px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 50px 10%;
+      background: linear-gradient(to right, #a5d6a7, #81c784);
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      flex: 1 1 300px;
+      color: #1b5e20;
+    }
+
+    .hero-text h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      background-color: #2e7d32;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero-images {
+      position: relative;
+      width: 100%;
+      max-width: 500px;
+      height: 450px;
+      margin-top: 30px;
+    }
+
+    .circle {
+      position: absolute;
+      border-radius: 50%;
+      border: 3px solid #ffffff;
+      object-fit: cover;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    .circle:nth-child(1) { width: 130px; height: 130px; top: 20px; left: 20px; }
+    .circle:nth-child(2) { width: 150px; height: 150px; top: 50px; left: 180px; }
+    .circle:nth-child(3) { width: 120px; height: 120px; top: 30px; left: 340px; }
+    .circle:nth-child(4) { width: 140px; height: 140px; top: 200px; left: 80px; }
+    .circle:nth-child(5) { width: 130px; height: 130px; top: 240px; left: 260px; }
+
+    /* About Section */
+    #about {
+      padding: 50px 10%;
+      background-color: #e8f5e9;
+      color: #1b5e20;
+    }
+
+    #about h2 {
+      font-size: 32px;
+    }
+
+    #about p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    #more-about {
+      display: none;
+    }
+
+    .read-more-btn {
+      color: #2e7d32;
+      cursor: pointer;
+      font-weight: bold;
+      text-decoration: underline;
+      background: none;
+      border: none;
+      margin-top: 10px;
+    }
+
+    footer {
+      background-color: #2e7d32;
+      color: white;
+      padding: 40px 0;
+      font-size: 14px;
+    }
+
+    footer .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    footer .footer-column {
+      flex: 1;
+      min-width: 250px;
+      margin-bottom: 20px;
+    }
+
+    footer h3 {
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    footer ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    footer ul li a {
+      color: white;
+      text-decoration: none;
+    }
+
+    footer .social-links a {
+      color: white;
+      margin-right: 15px;
+      text-decoration: none;
+    }
+
+    footer .bottom-bar {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="logo">
+        <img src="imageslogo.png.png" alt="GB Logo">
+        <h1>GB Student Talent Hub</h1>
+      </div>
+      <nav>
+ <ul>
+  <li><a href="#top">Home</a></li>
+  <li><a href="#about">About</a></li>
+  <li><a href="Oppourtinity.html">Opportunities</a></li>
+  <li><a href="RegistrationPage.html">Register</a></li>
+  <li><a href="#contact-section">Contact</a></li>
+</ul>
+</nav>
+
+    </div>
+  </header>
+
+  <!-- Anchor for Home -->
+  <div id="top"></div>
+
+  <!-- Welcome Banner -->
+  <div class="welcome-banner">
+    Welcome to the GB Student Talent Hub
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Empowering the Future of GB</h2>
+      <p>Join our student talent network and showcase your skills to the world.</p>
+      <a href="RegistrationPage.html" class="btn">Register Now</a>
+    </div>
+    <div class="hero-images">
+      <img src="sara.jpg" class="circle" alt="Student 1">
+      <img src="kubra.jpg" class="circle" alt="Student 2">
+      <img src="alina.jpg" class="circle" alt="Student 3">
+      <img src="pinko.jpg" class="circle" alt="Student 4">
+      <img src="anmol.jpg" class="circle" alt="Student 5">
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About GB Student Talent Hub</h2>
+    <p>
+      GB Student Talent Hub is an online platform created to empower the youth of Gilgit-Baltistan.
+      <span id="more-about">
+        Our mission is to help students discover, enhance, and promote their skills and talents across different domains. Whether it's arts, science, sports, or technology, we aim to build a strong network that supports growth, visibility, and career opportunities.
+      </span>
+    </p>
+    <button class="read-more-btn" onclick="toggleMore()">Read More</button>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <!-- About in Footer -->
+      <div class="footer-column">
+        <h3>About GB Student Talent Hub</h3>
+        <p>Empowering students from Gilgit-Baltistan by connecting them with opportunities to showcase their talents and skills.</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#top">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="Oppourtinity.html">Opportunities</a></li>
+          <li><a href="RegistrationPage.html">Register</a></li>
+          <li><a href="#contact-section">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Section -->
+      <div class="footer-column" id="contact-section">
+        <h3>Contact Information</h3>
+        <p>Email: <a href="mailto:info@gbtalenthub.com">info@gbtalenthub.com</a></p>
+        <p>Phone: +92 3444008381</p>
+        <p>Address: Aliabad, Hunza, Gilgit-Baltistan</p>
+      </div>
+
+      <!-- Social Media -->
+      <div class="footer-column">
+        <h3>Follow Us</h3>
+        <div class="social-links">
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-bar">
+      <p>&copy; 2025 GB Student Talent Hub. All rights reserved.</p>
+      <p><a href="terms.html" style="color: white;">Terms of Service</a> | <a href="privacy.html" style="color: white;">Privacy Policy</a></p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMore() {
+      var more = document.getElementById("more-about");
+      var btn = document.querySelector(".read-more-btn");
+      if (more.style.display === "inline") {
+        more.style.display = "none";
+        btn.textContent = "Read More";
+      } else {
+        more.style.display = "inline";
+        btn.textContent = "Read Less";
+      }
+    }
+  </script>
+
+</body>
+</html>
+<section id="welcome" class="explore-section">
+    <img src="explore.jpg" alt="Mountains">
+    <div class="explore-text">
+      <h2>Explore the website about Hunza</h2>
+      <p>Discover the hidden beauty of Northern Pakistan with breathtaking views and rich culture. Hunza Valley is a breathtaking mountainous region in Gilgit-Baltistan, Pakistan, known for its stunning landscapes, rich culture, and peaceful environment. Surrounded by snow-capped peaks, including Rakaposhi and Ultar Sar, it attracts tourists with its natural beauty, historical forts like Baltit and Altit, and warm hospitality. The valley is also famous for its high literacy rate and healthy lifestyle.</p>
+      <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" class="video-link">
+        <i class="fas fa-play-circle"></i> Watch the Video
+      </a>
+    </div>
+  </section>
